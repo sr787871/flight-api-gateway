@@ -2,3 +2,5 @@ node_modules/
 dist/
 .env
 combined.log
+gateway.log
+*.log
